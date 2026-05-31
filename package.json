@@ -1,0 +1,19 @@
+{
+  "name": "hospitable-api-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP bridge for the Hospitable Public API.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saran-007/hospitable-api-mcp.git"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.2",
+    "zod": "^3.24.1"
+  }
+}
